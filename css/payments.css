@@ -37,6 +37,25 @@
     grid-column: span 2;
 }
 
+.travel-packages.payments .content-container .image-gallery .image.first {
+  background: url(../img/travel-packages/japan1-mobile.png) no-repeat;
+  background-size: cover;
+}
+.travel-packages.payments .content-container .image-gallery .image.second {
+  background: url(../img/travel-packages/japan2-mobile.png) no-repeat;
+  background-size: cover;
+}
+.travel-packages.payments .content-container .image-gallery .image.thirdy {
+  background: url(../img/travel-packages/japan3-mobile.png) no-repeat;
+  background-size: cover;
+}
+
+.travel-packages.payments .content-container .image-gallery .image.colspan-2 {
+  grid-column: span 2;
+}
+
+
+
 
 @media screen and (min-width: 768px) {
   .payments .content-container .image-gallery .image.first {
@@ -49,6 +68,19 @@
   }
   .payments .content-container .image-gallery .image.thirdy {
     background: url(../img/gallery3-tablet.png) no-repeat;
+    background-size: cover;
+  }
+
+    .travel-packages.payments .content-container .image-gallery .image.first {
+    background: url(../img/travel-packages/japan1-tablet.png) no-repeat;
+    background-size: cover;
+  }
+  .travel-packages.payments .content-container .image-gallery .image.second {
+    background: url(../img/travel-packages/japan2-tablet.png) no-repeat;
+    background-size: cover;
+  }
+  .travel-packages.payments .content-container .image-gallery .image.thirdy {
+    background: url(../img/travel-packages/japan3-tablet.png) no-repeat;
     background-size: cover;
   }
 }
